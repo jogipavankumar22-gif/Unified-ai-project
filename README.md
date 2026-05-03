@@ -101,7 +101,7 @@ unified-ai-project/
   2. Mental Health Companion  
   3. Resume Analyzer
 
-*(Add a screenshot of the main dashboard here)*
+
 ![Main Dashboard](screenshot-dashboard.png)
 
 * **Key Capabilities:**
@@ -111,10 +111,10 @@ unified-ai-project/
   * Real-time chat with loading states
   * Integration with static resume analyzer
 
-*(Add a screenshot of the Chat Interface here)*
+
 ![Chat Interface](screenshot-chat.png)
 
-*(Add a screenshot of the Resume Analyzer here)*
+
 ![Resume Analyzer](screenshot-resume.png)
 
 ---
